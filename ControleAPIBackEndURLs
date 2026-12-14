@@ -1,0 +1,7 @@
+http://localhost:3000/v1/controle-filmes/filme
+
+http://localhost:3000/v1/controle-filmes/filme/1
+
+http://localhost:3000/v1/controle-filmes/filme/999
+
+http://localhost:3000/v1/controle-filmes/filtro/filme?nome=
